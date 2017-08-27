@@ -1,3 +1,5 @@
+    use samplebd;
+
     create table customer (id varchar(10),name varchar(20),age int);
     insert into customer values (1,'dev-chakri',28);
     insert into customer values (1,'dev-john',22);
