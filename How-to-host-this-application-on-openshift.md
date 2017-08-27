@@ -10,3 +10,6 @@ Deployment config update
           volumeMounts:
           - name: dbconfig
             mountPath: /opt/config/
+
+      while true;do curl http://welcome-dev.10.91.46.143.nip.io/jersey-mysql/rest/api/; echo " ";sleep 1; done;
+      oc adm policy add-scc-to-user anyuid -z default
